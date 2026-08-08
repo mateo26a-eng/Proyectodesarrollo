@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los cofres del conocimiento - Organizador Académico</title>
+</head>
+<body>
+
+    <header>
+        <h1>Los Cofres del Conocimiento</h1>
+        <p>Tu organizador académico en un solo lugar</p>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#problema">El problema</a></li>
+                <li><a href="#tareas">Registrar tarea</a></li>
+                <li><a href="#horario">Horario</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>¿Qué es Los Cofres del Conocimiento?</h2>
+            <p>
+                Los Cofres del Conocimiento es una aplicación pensada para estudiantes de técnica y
+                tecnología que necesitan organizar sus materias, tareas y horarios
+                de clase en un solo lugar, sin depender de cuadernos, notas sueltas
+                o múltiples aplicaciones.
+            </p>
+        </section>
+
+        <section id="problema">
+            <h2>Problema que soluciona</h2>
+            <p>
+                Muchos estudiantes olvidan fechas de entrega o manejan su tiempo de
+                forma desordenada porque no cuentan con una herramienta simple y
+                enfocada en el contexto académico.
+            </p>
+
+            <h3>Objetivo general</h3>
+            <p>
+                Diseñar una aplicación web sencilla que permita registrar materias,
+                tareas y horarios en un solo lugar, facilitando la organización
+                académica del estudiante.
+            </p>
+
+            <h3>Aplicaciones similares</h3>
+            <ul>
+                <li>Google Calendar</li>
+                <li>My Study Life</li>
+                <li>Notion</li>
+                <li>Todoist</li>
+            </ul>
+
+            <h3>Aporte de esta idea</h3>
+            <p>
+                A diferencia de las herramientas anteriores, Los Cofres del Conocimiento está
+                enfocado exclusivamente en el contexto académico de estudiantes
+                técnicos, es más simple de usar y no requiere configuración
+                compleja ni creación de cuenta.
+            </p>
+        </section>
+
+        <section id="tareas">
+            <h2>Registrar una tarea</h2>
+            <form action="#" method="post">
+                <label for="materia">Materia:</label><br>
+                <input type="text" id="materia" name="materia" placeholder="Ej: Programación I"><br><br>
+
+                <label for="tarea">Nombre de la tarea:</label><br>
+                <input type="text" id="tarea" name="tarea" placeholder="Ej: Taller HTML"><br><br>
+
+                <label for="fecha">Fecha de entrega:</label><br>
+                <input type="date" id="fecha" name="fecha"><br><br>
+
+                <label for="prioridad">Prioridad:</label><br>
+                <select id="prioridad" name="prioridad">
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select><br><br>
+
+                <label for="descripcion">Descripción:</label><br>
+                <textarea id="descripcion" name="descripcion" rows="4" cols="40" placeholder="Detalles de la tarea..."></textarea><br><br>
+
+                <input type="submit" value="Guardar tarea">
+                <input type="reset" value="Limpiar">
+            </form>
+        </section>
+
+        <section id="horario">
+            <h2>Horario semanal</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                        <th>Viernes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>7:00 - 9:00</td>
+                        <td>Programación I</td>
+                        <td>Inglés</td>
+                        <td>Programación I</td>
+                        <td>Matemáticas</td>
+                        <td>Libre</td>
+                    </tr>
+                    <tr>
+                        <td>9:00 - 11:00</td>
+                        <td>Matemáticas</td>
+                        <td>Libre</td>
+                        <td>Inglés</td>
+                        <td>Programación I</td>
+                        <td>Ética</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <address>
+                Desarrollado por: [By Mateo Castaño and Camilo Fernández] <br>
+                Correo: <a href="mailto:matcastano@cesde.net">matcastano@cesde.net</a>, <a href="mailto:camilo.fernandez@cesde.net">cafernandez@cesde.net</a>
+            </address>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Los Cofres del Conocimiento. Proyecto académico - Introducción a la Programación.</p>
+    </footer>
+
+</body>
+</html>
